@@ -13,7 +13,7 @@ Pocketoni takes you from what you read to what you write: save articles, keep th
 ## Save
 
 - **iPhone and iPad:** in Safari or any app, tap **Share**, then **Pocketoni**. If you don't see it, tap **More** at the end of the row and turn Pocketoni on (drag it to the front to keep it handy).
-- **Mac:** click **Save to Pocketoni** in Safari's toolbar (turn it on in Safari › Settings › Extensions), or use the Chrome extension.
+- **Mac:** **Share › Pocketoni** in Safari, News, Notes, Mail and other apps (the first time, choose **Edit Extensions…** at the end of the Share menu and tick Pocketoni); or click **Save to Pocketoni** in Safari's toolbar (turn it on in Safari › Settings › Extensions), or use the Chrome extension.
 - **Anywhere:** **＋** (Save a link) and paste a link, or **Import** a Pocket export or your browser's bookmarks (Settings › Library & sync).
 
 Pocketoni fetches the page's details and keeps a clean copy for Reader view, so you can read it offline. Home's **Read** column lists saves you haven't opened yet.
@@ -51,6 +51,6 @@ Export your library now and then (Settings › Library & sync › Export library
 
 ## Getting started and tips
 
-Home's **Getting started** card lists the first things to try; hide it with ×, and bring it back in Settings › About › Help. Tips show once, the first time you do something; **Show tips again** in Settings › About › Help shows them again.
+Home's **Getting started** card lists the first things to try; hide it with ×, and bring it back in Settings › Help. To do the steps again, choose **Start over** on the card or **Start Getting started over** in Settings › Help: the steps untick and tick off again as you do them (sync stays ticked while it's on), and nothing in your library is deleted. Tips show once, the first time you do something; **Show again** beside Tips in Settings › Help shows them again.
 
-Questions or problems: Settings › About › Help › **Report a problem**, or write to alurlabs+beta@gmail.com.
+Questions or problems: Settings › Help › **Report a problem**, or write to alurlabs+beta@gmail.com.
