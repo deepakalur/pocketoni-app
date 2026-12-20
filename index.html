@@ -2,29 +2,70 @@
 layout: default
 kind: home
 ---
-<h1>From what you read to what you write.</h1>
-<p class="lede">Pocketoni is a library and writing tool for writers and creators. Save articles, keep the parts that matter, and draft with your sources beside you, on iPhone, iPad and Mac. Coming soon on Android and Windows.</p>
+<section class="hero">
+  <div class="hero-text">
+    <h1>Read it. Argue with it. Write about it.</h1>
+    <p class="lede">Pocketoni turns the articles you save and what you think about them into drafts you can publish. A private library and writing tool for writers and creators, on iPhone, iPad and Mac.</p>
+    {% if site.signup_url != "" %}
+    <p><a class="button" href="{{ site.signup_url }}">Join the beta</a></p>
+    {% else %}
+    <p><span class="button off">Beta sign-up opens soon</span></p>
+    {% endif %}
+    <p class="small">Free during the beta. Invitations come through Apple's TestFlight.</p>
+  </div>
+  <div class="loop" aria-label="Saved, highlighted, drafted, shared">
+    <div>Saved: “Effort is the new signal”</div>
+    <div>⟂ Counterpoint · ? Question · ✓ Agree</div>
+    <div>Your response, drafted, quotes linked</div>
+    <div>Ready for LinkedIn, Substack or your newsletter</div>
+  </div>
+</section>
 
-{% if site.signup_url != "" %}
-<p><a class="button" href="{{ site.signup_url }}">Sign up for the beta</a></p>
-{% else %}
-<p><span class="button off">Beta sign-up opens soon</span></p>
-{% endif %}
-<p class="small">Free during the beta. Invitations come through Apple's TestFlight.</p>
-
-<div class="cards">
-  <div class="card"><h3>Save and read</h3><p>Save a link from your phone, your Mac or your browser, and read a clean copy without the clutter.</p></div>
-  <div class="card"><h3>Keep what matters</h3><p>Highlight a passage and say why: agree, disagree, a question. Your highlights stay with their source.</p></div>
-  <div class="card"><h3>Write with sources</h3><p>Draft in a notebook with the articles and highlights beside the text. Every quote keeps its link.</p></div>
-  <div class="card"><h3>AI on your device</h3><p>Ask about what you're reading and summarize it, answered on the device with Apple Intelligence or, on a Mac with Apple silicon, Gemma. It writes only when you ask.</p></div>
+<h2>From reading to writing, in five steps</h2>
+<div class="verbs">
+  <figure>
+    <img src="{{ '/assets/shots/save.png' | relative_url }}" alt="Reader view of a saved article, with the tour's card saying it's saved" loading="lazy" width="390" height="844">
+    <figcaption><b>Save</b> from Safari, any app or your Mac's browser, and read a clean copy, even offline.</figcaption>
+  </figure>
+  <figure>
+    <img src="{{ '/assets/shots/highlight.png' | relative_url }}" alt="Highlighted sentences in Reader view, one marked Agree with a note" loading="lazy" width="390" height="844">
+    <figcaption><b>Highlight</b> a passage and say where you stand: Agree, Counterpoint or Question, with a line of your own.</figcaption>
+  </figure>
+  <figure>
+    <img src="{{ '/assets/shots/think.png' | relative_url }}" alt="The Highlights list, each highlight with its stance and source" loading="lazy" width="390" height="844">
+    <figcaption><b>Ask</b> about what you're reading, answered on your device. Your highlights and questions collect, each with its source.</figcaption>
+  </figure>
+  <figure>
+    <img src="{{ '/assets/shots/write.png' | relative_url }}" alt="A response note, its points under Where I agree, the passage quoted" loading="lazy" width="390" height="844">
+    <figcaption><b>Write</b> your response from your own thoughts: an outline, then a draft, every quote linked.</figcaption>
+  </figure>
 </div>
+<p><b>Share</b> it: Write a post turns a note into a LinkedIn or X post, Copy and open Substack starts a Substack post, and Copy keeps the formatting for anywhere else.</p>
+
+<h2>Home shows what's waiting</h2>
+<p>Continue picks up where you left off. <b>Read</b> lists what you've saved and not opened, <b>Think</b> the articles you've said enough about to respond to and the questions you left open, <b>Write</b> your drafts and ideas.</p>
+<figure class="wide">
+  <img src="{{ '/assets/shots/home.png' | relative_url }}" alt="Pocketoni's Home on a Mac: Continue, then Read, Think and Write columns" loading="lazy" width="1280" height="800">
+</figure>
+
+<h2>Try it in five minutes</h2>
+<p>The first time you open Pocketoni, a short tour takes you through all five steps on a practice article like <a href="{{ '/practice/effort/' | relative_url }}">Effort is the new signal</a>: you highlight it, argue with it, ask about it and write a response of your own, ready to post.</p>
 
 <h2>Your library is yours</h2>
 <p>Read-later apps have shut down and taken their users' libraries with them. Pocketoni is local-first: your saves, highlights and notes live on your devices, and sync goes through storage you already have, such as iCloud Drive. There's no Pocketoni account and no Pocketoni server. You can export everything at any time.</p>
 
-<h2>What you need</h2>
-<p>An iPhone or iPad with iOS 16 or later, or a Mac with macOS 14 or later. On a Mac, the Safari and Chrome extensions save the page you're on.</p>
+<h2>Who it's for</h2>
+<p>Writers and creators who build what they write out of what they read: newsletter writers, LinkedIn and Substack authors, essayists, and anyone who keeps notes on their reading.</p>
+
+<h2>Questions</h2>
+<details><summary>Does AI write for me?</summary><p>Only when you ask. Ask answers about what you're reading, and Write my response drafts from an outline of your own points, as a suggestion you edit. AI runs on your device: Apple Intelligence, or Gemma on a Mac with Apple silicon. Without either, everything else works, and Write my response can use your outline as the note.</p></details>
+<details><summary>What do I need?</summary><p>An iPhone or iPad with iOS 16 or later, or a Mac with macOS 14 or later. On a Mac, the Share menu and the Safari and Chrome extensions save the page you're on. Other platforms are decided after the beta.</p></details>
+<details><summary>What does it cost?</summary><p>It's free during the beta. At launch the core stays free, with a one-time Pro unlock.</p></details>
+<details><summary>Can I leave with my data?</summary><p>Yes. Export your whole library at any time as a file you can import on any device, or as bookmarks.</p></details>
 
 <h2>About the beta</h2>
 <p>Pocketoni is still being built. Expect changes, and the occasional bug: keep an export of your library now and then. Please read the <a href="{{ '/terms/' | relative_url }}">beta terms</a> and the <a href="{{ '/privacy/' | relative_url }}">privacy policy</a>. Signing up asks for your email address and the devices you'd test on, used only to invite you.</p>
+{% if site.signup_url != "" %}
+<p><a class="button" href="{{ site.signup_url }}">Join the beta</a></p>
+{% endif %}
 <p>New to Pocketoni? <a href="{{ '/guide/' | relative_url }}">How Pocketoni works</a> takes five minutes to read.</p>

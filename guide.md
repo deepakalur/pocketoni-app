@@ -4,7 +4,7 @@ title: How Pocketoni works
 permalink: /guide/
 ---
 
-<!-- Copied from docs/guide.md in the Pocketoni repository, the master copy. Edit it there. -->
+<!-- Copied from docs/guide.md in the Pocketoni repository, the master copy. Edit it there; the pictures are added here only. -->
 
 # How Pocketoni works
 
@@ -20,9 +20,13 @@ Pocketoni fetches the page's details and keeps a clean copy for Reader view, so 
 
 ## Read
 
+![Reader view of a saved article]({{ '/assets/shots/save.png' | relative_url }})
+
 Open a save to read it in **Reader view**: just the text, in a clean layout. **Web page** shows the original. Your place is kept as you read, and Home's **Continue** brings you back to it.
 
 ## Highlight, and say where you stand
+
+![Highlighted sentences, one marked Agree with a note]({{ '/assets/shots/highlight.png' | relative_url }})
 
 Select a passage and choose **Highlight**. Then say where you stand:
 
@@ -34,12 +38,16 @@ Add a line of your own if you like. Your thoughts collect on Home's **Think**: a
 
 ## Write
 
+![A response note with its passages quoted]({{ '/assets/shots/write.png' | relative_url }})
+
 - **＋ Idea** catches a thought in a few words, from anywhere.
 - A **note** is where you write. Its **Library** panel keeps your sources beside the draft, and a quote you add from it keeps its link.
 - **Write my response**, on an article ready to respond, drafts an outline from your thoughts on it, for you to write from.
 - Notes live in **notebooks**, with stages (idea, drafting, ready, published) if you want them. Home's **Write** column shows your drafts and ideas.
 
 ## Ask
+
+![The Highlights list, each with its stance]({{ '/assets/shots/think.png' | relative_url }})
 
 **Ask**, in Reader view or a note, answers questions about what you're reading: a summary, what's missing, counterpoints, or anything you type. Answers are made on your device, with Apple Intelligence or, on a Mac with Apple silicon, Gemma (Settings › AI). They know nothing past their training, so check what matters.
 
@@ -49,8 +57,10 @@ Pocketoni has no account and no server. To use it on more than one device, turn 
 
 Export your library now and then (Settings › Library & sync › Export library): it's a complete copy you can import on any device.
 
-## Getting started and tips
+## The tour and tips
 
-Home's **Getting started** card lists the first things to try; hide it with ×, and bring it back in Settings › Help. To do the steps again, choose **Start over** on the card or **Start Getting started over** in Settings › Help: the steps untick and tick off again as you do them (sync stays ticked while it's on), and nothing in your library is deleted. Tips show once, the first time you do something; **Show again** beside Tips in Settings › Help shows them again.
+The first time you open Pocketoni, three short cards show what it's for, and one question asks what you write and read. Then the **tour** takes you through the five things Pocketoni does, one at a time, on a short practice article: **save** it, **highlight** two sentences and say where you stand, **ask** about one (or highlight one more, on devices without Apple Intelligence), **write** your response from your thoughts, and **share** it the way that fits what you write. A card at the bottom says what to do next; each step moves on when you've done it. **Skip** stops it; Home's **Your first five minutes** resumes it or starts it over, and so does Settings › Help › **Take the tour**. What you make in the tour stays in your library; delete the practice article like any save.
+
+Settings › Help also has **Show the welcome again** and **What you write and read**. Tips show once, the first time you open a screen or do something, and later a few cards on Home offer things when they become useful, such as saving from Safari or turning on sync; **Show again** beside Tips in Settings › Help brings them all back.
 
 Questions or problems: Settings › Help › **Report a problem**, or write to alurlabs+beta@gmail.com.
