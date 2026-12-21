@@ -3,8 +3,15 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>{% if page.title %}{{ page.title }} · {% endif %}{{ site.title }}</title>
-  <meta name="description" content="{{ site.description }}">
+  {%- comment -%} A practice article (article: true) is saved by the app's tour: its own title, description and author, and og:type article so Pocketoni files it as an Article. {%- endcomment %}
+  <title>{% if page.article %}{{ page.title }}{% elsif page.title %}{{ page.title }} · {{ site.title }}{% else %}{{ site.title }}{% endif %}</title>
+  <meta name="description" content="{{ page.description | default: site.description | escape }}">
+  <meta property="og:title" content="{{ page.title | default: site.title | escape }}">
+  <meta property="og:description" content="{{ page.description | default: site.description | escape }}">
+  <meta property="og:type" content="{% if page.article %}article{% else %}website{% endif %}">
+  {%- if page.author %}
+  <meta name="author" content="{{ page.author }}">
+  {%- endif %}
   <link rel="icon" href="{{ '/assets/icon.png' | relative_url }}">
   <link rel="stylesheet" href="{{ '/assets/style.css' | relative_url }}">
 </head>

@@ -2,6 +2,9 @@
 layout: default
 title: Effort is the new signal
 permalink: /practice/effort/
+article: true
+author: Pocketoni
+description: "When anything can be produced endlessly, will effort become the clearest sign that a person cared? A short practice piece for Pocketoni's tour."
 ---
 
 <!-- A practice article for the tour (CL-224); its text is in the Pocketoni repository, packages/pocketoni_core/lib/src/store/practice_library.dart. -->
