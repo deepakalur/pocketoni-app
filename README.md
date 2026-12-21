@@ -1,6 +1,7 @@
 # Pocketoni website
 
-The public website for Pocketoni's beta, served by GitHub Pages: the home page with the beta sign-up, the privacy policy and the beta terms.
+The public website for Pocketoni's beta, served by GitHub Pages at <https://deepakalur.github.io/pocketoni-app/>: the home page with the beta sign-up, the privacy policy and the beta terms.
+
 
 - `privacy.md` and `terms.md` are copies of `docs/privacy.md` and `docs/terms.md` in the Pocketoni app's repository, which are the masters (the app carries the same copies). Change them there, then copy them here with the front matter kept.
 - `_config.yml` holds the sign-up form's link (`signup_url`).
