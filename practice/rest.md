@@ -2,6 +2,9 @@
 layout: default
 title: Rest is part of the work
 permalink: /practice/rest/
+article: true
+author: Pocketoni
+description: "Rest treated as a reward never comes, and the hours away from a problem are often when the thinking happens. A short practice piece for Pocketoni's tour."
 ---
 
 <!-- A practice article for the tour (CL-224); its text is in the Pocketoni repository, packages/pocketoni_core/lib/src/store/practice_library.dart. -->

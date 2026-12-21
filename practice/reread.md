@@ -2,6 +2,9 @@
 layout: default
 title: Why we reread
 permalink: /practice/reread/
+article: true
+author: Pocketoni
+description: "You never reread the same book, because you aren't the same reader. A short practice piece for Pocketoni's tour."
 ---
 
 <!-- A practice article for the tour (CL-224); its text is in the Pocketoni repository, packages/pocketoni_core/lib/src/store/practice_library.dart. -->

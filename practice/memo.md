@@ -2,6 +2,9 @@
 layout: default
 title: The meeting that should have been a memo
 permalink: /practice/memo/
+article: true
+author: Pocketoni
+description: "Meetings are the most expensive way to share information, but some decisions need the friction of a room. A short practice piece for Pocketoni's tour."
 ---
 
 <!-- A practice article for the tour (CL-224); its text is in the Pocketoni repository, packages/pocketoni_core/lib/src/store/practice_library.dart. -->
